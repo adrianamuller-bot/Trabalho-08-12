@@ -358,11 +358,64 @@
 }
 
 .falha {
-     width:  800px;
+    width:  800px;
     height: 20px;
     border: 0px solid rgb(169, 169, 169);
     margin-left: 270px;
     margin-top: -20px;
     font-size: 14px;
     color: rgb(149, 0, 0)  ;
+} 
+
+.div-inspecionar {
+    width:  800px;
+    height: 20px;
+    border: 0px solid rgb(169, 169, 169);
+    margin-left: 370px;
+    margin-top: -5px;
+    font-size: 14px;
+    color: rgb(149, 0, 0)  ;
+    
+    
+}
+
+.inspecionar {
+     color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 10px 40px;
+            background-color: #ffffff;    
+            border-radius: 10px;
+            transition: background 0.2s;
+            margin-left: 275px;
+            margin-top: -30px;
+            color: red;
+            border: 2px solid red;
+
+        }
+.div-os {
+ width:  800px;
+    height: 20px;
+    border: 0px solid rgb(169, 169, 169);
+    margin-left: 370px;
+    margin-top: -20px;
+    font-size: 14px;
+    color: rgb(149, 0, 0)  ;
+}
+
+.os {
+ color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 10px 40px;
+            background-color: #ff0000;    
+            border-radius: 10px;
+            transition: background 0.2s;
+            margin-left: 500px;
+            margin-top: -30px;
+            color: rgb(255, 255, 255);
+            border: 2px solid red;
+
 }

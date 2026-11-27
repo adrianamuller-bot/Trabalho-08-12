@@ -55,5 +55,8 @@
         <div class="visao-texto1">Superaquecimento Crítico no transformador de solda (94°C). Bloqueio automático acionado.</div>
         <div class="visao-logoa1"><h5>AÇÃO IMEDIATA NECESSÁRIA</h5></div>
         <div class="falha">2 equipamentos em falha crítica </div>
+        <div class="div-inspecionar"><a href="index" class="inspecionar">🔎Inspecionar Robô</a></div>
+        <div class="div-os"><a href="index" class="os">🔧Inspecionar Robô</a></div>
+        </div>
     </div>
 </div>
