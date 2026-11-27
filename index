@@ -20,7 +20,7 @@
         <div class="a"><h1>.</h1></div>   
         </div><h1></div>
     <div class="subtitulo"></div>
-    <div class="caminho-pao1"><a href="index.html" class="menu-item">🔧Modo Técnico (Tablet)</a></div>
+    <div class="caminho-pao1"><a href="index" class="menu-item">🔧Modo Técnico (Tablet)</a></div>
     <div class="caminho-pao2"><a href="index.html" class="menu-item2">📈Modo Engenheiro (Gestão)</a></div>
     <div class="fundo-pao"></div>
     <div class="fundo-pao2">🕓Turno 02    20:48</div>
@@ -49,10 +49,11 @@
 
     <div class="text-n"><h2>Monitoramento de Linha de Produção</h2></div>
 
-    <div class="visao">
-        <div class="visao-logo">🔧</div>
-        <div class="visao-titulo">Visão: Técnico de Manutenção (tablet Chão de Fábrica)</div>
-        <div class="visao-texto"><h5>Controles ampliados para toque (touch-friendly), alertas criticos em destaque e acesso à Ordem de Serviço.</h5></div>
-        <div class="visao-logoa"><h5>🛡️ Dados Restritos da Planta</h5></div>
+    <div class="visao1">
+        <div class="visao-logo1">⛔</div>
+        <div class="visao-titulo1"><h4>Robo Solda Ponto KUKA KR-210 (R-01)-Solda Ponto</h4></div>
+        <div class="visao-texto1">Superaquecimento Crítico no transformador de solda (94°C). Bloqueio automático acionado.</div>
+        <div class="visao-logoa1"><h5>AÇÃO IMEDIATA NECESSÁRIA</h5></div>
+        <div class="falha">2 equipamentos em falha crítica </div>
     </div>
 </div>
