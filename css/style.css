@@ -395,7 +395,7 @@
 
         }
 .div-os {
- width:  800px;
+    width:  800px;
     height: 20px;
     border: 0px solid rgb(169, 169, 169);
     margin-left: 370px;
@@ -419,3 +419,226 @@
             border: 2px solid red;
 
 }
+
+.qee {
+    width:  300px;
+    height: 180px;
+    border: 2px solid rgba(145, 145, 145, 0.534);
+    margin-left: -2px;
+    margin-top: 70px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.qee-titulo {
+    width:  150px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.qee-porcentagem {
+    width:  150px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.meta {
+    width:  100px;
+    height: 20px;
+    border: 2px solid rgb(1, 117, 1);
+    margin-left: 100px;
+    margin-top: -10px;
+    border-radius: 5px;
+    color: rgb(0, 93, 0);
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: rgba(101, 255, 101, 0.283);
+}
+
+.qee-texto {
+    width:  220px;
+    height: 20px;
+    border: 0px solid rgb(0, 178, 4);
+    margin-left: 13px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.qee-logo {
+ width:  28px;
+    height: 35px;
+    border: 0px solid rgb(0, 94, 255);
+    margin-left: 250px;
+    margin-top: -115px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: #0051ff3a;
+    
+}
+
+/*Ativos em operação COMEÇO*/
+
+.qee1 {
+    width:  300px;
+    height: 180px;
+    border: 2px solid rgba(145, 145, 145, 0.534);
+    margin-left: 350px;
+    margin-top: -183px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.qee-titulo1 {
+    width:  180px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.qee-porcentagem1 {
+    width:  150px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 20px;
+    margin-top: -25px;
+    border-radius: 10px;
+    color: green;
+    font-size: 25px;
+}
+
+.meta1 {
+    width:  100px;
+    height: 20px;
+    border: 0px solid rgb(255, 255, 255);
+    margin-left: 40px;
+    margin-top: 10px;
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: rgba(255, 255, 255, 0.283);
+}   
+
+.qee-texto1 {
+    width:  220px;
+    height: 20px;
+    border: 0px solid rgb(0, 178, 4);
+    margin-left: 13px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.qee-logo1 {
+ width:  28px;
+    height: 35px;
+    border: 0px solid rgb(0, 255, 17);
+    margin-left: 250px;
+    margin-top: -115px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: #00ff373a;
+    
+}
+
+/*Ativos em operação FIM*/
+
+/*Alerta Preventivo Começo*/
+
+.qee2 {
+    width:  300px;
+    height: 180px;
+    border: 2px solid rgba(145, 145, 145, 0.534);
+    margin-left: 700px;
+    margin-top: -183px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.qee-titulo2 {
+    width:  180px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.qee-porcentagem2 {
+    width:  150px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 20px;
+    margin-top: -25px;
+    border-radius: 10px;
+    color: rgb(255, 38, 0);
+    font-size: 25px;
+}
+
+.meta2 {
+    width:  100px;
+    height: 20px;
+    border: 2px solid rgb(255, 162, 0);
+    margin-left: 52px;
+    margin-top: 5px;
+    border-radius: 5px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: rgba(255, 204, 0, 0.283);
+}   
+
+.qee-texto2 {
+    width:  220px;
+    height: 20px;
+    border: 0px solid rgb(0, 178, 4);
+    margin-left: 13px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.qee-logo2 {
+ width:  28px;
+    height: 35px;
+    border: 0px solid rgb(0, 255, 17);
+    margin-left: 250px;
+    margin-top: -115px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: #00ff373a;
+    
+}
+
+.qee-logofdp {
+    
+}
+
+/*Alerta Preventivo FIM*/
