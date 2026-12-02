@@ -78,6 +78,37 @@
             <div class="qee-texto2">Eficiência Global dos Equipamentos no Turno</div>
             <div class="qee-logo2"></div>
             <div class="qee-logofdp">⚠️</div>
+            </div>
+
+            <div class="qee3">
+            <div class="qee-titulo3">Parada / Falha Crítica</div>
+            <div class="qee-porcentagem3"><h1>2</h1></div> 
+            <div class="meta3">Crítico</div>    
+            <div class="qee-texto3">Equipamentos Bloqueados aguardando OS</div>
+            <div class="qee-logo3">🚫</div>
+            </div>
+
+            <div class="buscar-ativo">
+                <div class="ba-titulo"> Buscar Ativo / Código IOT <!-- ba = Buscar Ativo -->
+                <div class="ba-campo">🔎 Ex: R-01, KUKA, Solda, Prensa...</div>
+                <div class="sp-seletor">Setor da Planta</div> <!-- sp = Setor da Planta -->
+                <div class="sp-campo">🚩Todos os Setores (4)</div>
+                <div class="filtro-limpar">🌪️Limpar filtros</div>
+                <div class="linha"></div>
+                <div class="estado">Estados:</div>
+                <div class="estado-todos">Todos</div>
+                <div class="estado-ok">OK (Normal)</div>
+                <div class="estado-ok-verde"><h1>°</h1></div>
+                <div class="estado-ok1">Atenção</div>
+                <div class="estado-ok-yellow"><h1>°</h1></div>
+                <div class="estado-ok2">Falha Crítica</div>
+                <div class="estado-ok-red"><h1>°</h1></div>
+            </div>
+          
+            <div class="r-81">
+            <div class="r-81-titulo">R-81</div>
+            <div class="r-81-titulo2"><h6>Robô Solda Ponto KUKA KR-210</h6 ></div>
+            </div>
          </div> 
         </div>
     </div>

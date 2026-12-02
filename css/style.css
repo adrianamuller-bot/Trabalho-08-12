@@ -421,7 +421,7 @@
 }
 
 .qee {
-    width:  300px;
+    width:  250px;
     height: 180px;
     border: 2px solid rgba(145, 145, 145, 0.534);
     margin-left: -2px;
@@ -477,7 +477,7 @@
  width:  28px;
     height: 35px;
     border: 0px solid rgb(0, 94, 255);
-    margin-left: 250px;
+    margin-left: 200px;
     margin-top: -115px;
     border-radius: 5px;
     font-family: Arial, Helvetica, sans-serif;
@@ -492,10 +492,10 @@
 /*Ativos em operação COMEÇO*/
 
 .qee1 {
-    width:  300px;
+    width:  250px;
     height: 180px;
     border: 2px solid rgba(145, 145, 145, 0.534);
-    margin-left: 350px;
+    margin-left: 285px;
     margin-top: -183px;
     border-radius: 10px;
     background-color: white;
@@ -550,7 +550,7 @@
  width:  28px;
     height: 35px;
     border: 0px solid rgb(0, 255, 17);
-    margin-left: 250px;
+    margin-left: 200px;
     margin-top: -115px;
     border-radius: 5px;
     font-family: Arial, Helvetica, sans-serif;
@@ -567,10 +567,10 @@
 /*Alerta Preventivo Começo*/
 
 .qee2 {
-    width:  300px;
+    width:  250px;
     height: 180px;
     border: 2px solid rgba(145, 145, 145, 0.534);
-    margin-left: 700px;
+    margin-left: 565px;
     margin-top: -183px;
     border-radius: 10px;
     background-color: white;
@@ -592,7 +592,7 @@
     margin-left: 20px;
     margin-top: -25px;
     border-radius: 10px;
-    color: rgb(255, 38, 0);
+    color: rgb(255, 162, 0);
     font-size: 25px;
 }
 
@@ -603,7 +603,7 @@
     margin-left: 52px;
     margin-top: 5px;
     border-radius: 5px;
-    color: rgb(0, 0, 0);
+    color: rgb(135, 50, 0);
     display: flex;
     align-items: center;     
     justify-content: center; 
@@ -622,10 +622,10 @@
 }
 
 .qee-logo2 {
- width:  28px;
+    width:  28px;
     height: 35px;
     border: 0px solid rgb(0, 255, 17);
-    margin-left: 250px;
+    margin-left: 200px;
     margin-top: -115px;
     border-radius: 5px;
     font-family: Arial, Helvetica, sans-serif;
@@ -633,12 +633,330 @@
     display: flex;
     align-items: center;     
     justify-content: center; 
-    background-color: #00ff373a;
+    background-color: #fbff003a;
     
 }
 
 .qee-logofdp {
-    
+    width:  28px;
+    height: 35px;
+    border: 0px solid rgb(0, 255, 17);
+    margin-left: 200px;
+    margin-top: -36px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
 }
 
 /*Alerta Preventivo FIM*/
+
+/*Falha Crítica COMEÇO*/
+
+.qee3 {
+    width:  250px;
+    height: 180px;
+    border: 2px solid rgba(145, 145, 145, 0.534);
+    margin-left: 850px;
+    margin-top: -183px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.qee-titulo3 {
+    width:  180px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.qee-porcentagem3 {
+    width:  150px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145);
+    margin-left: 20px;
+    margin-top: -25px;
+    border-radius: 10px;
+    color: rgb(255, 0, 0);
+    font-size: 25px;
+}
+
+.meta3 {
+    width:  100px;
+    height: 20px;
+    border: 2px solid rgb(255, 0, 0);
+    margin-left: 52px;
+    margin-top: 5px;
+    border-radius: 5px;
+    color: rgb(120, 0, 0);
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: rgba(255, 0, 0, 0.283);
+}   
+
+.qee-texto3 {
+    width:  220px;
+    height: 20px;
+    border: 0px solid rgb(0, 178, 4);
+    margin-left: 13px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.qee-logo3 {
+    width:  28px;
+    height: 35px;
+    border: 0px solid rgb(255, 0, 0);
+    margin-left: 200px;
+    margin-top: -115px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    background-color: #ff00003a;
+    
+}
+
+.buscar-ativo {
+    width:  1100px;
+    height: 200px;
+    border: 2px solid rgb(145, 145, 145, 0.534);
+    margin-left: 0px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.ba-titulo {
+    width:  190px;
+    height: 20px;
+    border: 0px solid rgb(145, 145, 145, 0.534);
+    margin-left: 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ba-campo {
+    width:  440px;
+    height: 40px;
+    border: 2px solid rgb(145, 145, 145, 0.534);
+    margin-left: 0px;
+    margin-top: 5px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;     
+    justify-content: left; 
+    color: rgba(0, 0, 0, 0.183);
+}
+
+.sp-seletor {
+ width:  150px;
+    height: 35px;
+    border: 0px solid rgb(145, 145, 145, 0.534);
+    margin-left: 450px;
+    margin-top: -67px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ba-seletor {
+    width:  150px;
+    height: 35px;
+    border: 0px solid rgb(145, 145, 145, 0.534);
+    margin-left: 450px;
+    margin-top: -50px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sp-campo {
+    width:  300px;
+    height: 40px;
+    border: 2px solid rgb(145, 145, 145, 0.534);
+    margin-left: 450px;
+    margin-top: -12px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;  
+     display: flex;
+    align-items: center;     
+    justify-content: left; 
+}
+
+.filtro-limpar {
+     width:  300px;
+    height: 40px;
+    border: 2px solid rgb(145, 145, 145, 0.534);
+    margin-left: 760px;
+    margin-top: -43px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;  
+     display: flex;
+    align-items: center;     
+    justify-content:  center; 
+}
+
+.linha {
+    width: 1060px;
+    height: 0px;
+    border: 1px solid rgba(0, 0, 0, 0.062);
+    margin-top: 20px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 0px;
+}
+
+.estado {
+    color:rgba(0, 0, 0, 0.475);
+    margin-top: 35px;
+}
+
+.estado-todos {
+    width: 80px;
+    height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.062);
+    border-radius: 10px;
+    margin-top: -30px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 70px;
+    background-color: rgb(6, 0, 31);
+    color: white;
+}
+
+.estado-ok {
+     width: 140px;
+    height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.062);
+    border-radius: 10px;
+    margin-top: -41px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 160px;
+    background-color: aliceblue;
+   
+}
+
+.estado-ok-verde {
+     width: 20px;
+    height: 20px;
+    border: 0px solid rgba(0, 0, 0, 0.062);
+    border-radius: 10px;
+    margin-top: -24px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 170px;
+    color:rgb(0, 99, 0);
+}
+
+.estado-ok1 {
+     width: 110px;
+    height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.062);
+    border-radius: 10px;
+    margin-top: -37px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 310px;
+    background-color: aliceblue;
+   
+}
+
+.estado-ok-yellow {
+    width: 20px;
+    height: 20px;
+    border: 0px solid rgba(0, 0, 0, 0.062);
+    border-radius: 10px;
+    margin-top: -24px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 318px;
+    color:rgb(221, 255, 0);
+}
+
+.estado-ok2 {
+    width: 140px;
+    height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.062);
+    border-radius: 10px;
+    margin-top: -37px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 430px;
+    background-color: aliceblue;
+   
+}
+
+.estado-ok-red {
+    width: 20px;
+    height: 20px;
+    border: 0px solid rgba(0, 0, 0, 0.062);
+    border-radius: 10px;
+    margin-top: -24px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 439px;
+    color:rgb(255, 0, 0);
+}
+
+/* Campos de Máquinas (06) */
+
+.r-81 {
+    width: 300px;
+    height: 275px;
+    border: 2px solid rgb(255, 0, 0);
+    border-radius: 10px;
+    margin-top: 200px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: 0px;
+    background-color: white;
+}
+
+.r-81-titulo {
+    width: 40px;
+    height: 18px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    margin-top: -220px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: -65px;
+    color:white;
+    background-color: black;
+}
+
+.r-81-titulo2 {
+    width: 220px;
+    height: 30px;
+    border: 0px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    margin-top: -160px;
+    display: flex;
+    align-items: center;     
+    justify-content:  center; 
+    margin-left: -42px;
+    color:rgb(0, 0, 0);
+    font-size: 21px;
+}
