@@ -103,14 +103,250 @@
                 <div class="estado-ok-yellow"><h1>°</h1></div>
                 <div class="estado-ok2">Falha Crítica</div>
                 <div class="estado-ok-red"><h1>°</h1></div>
+                </div>
             </div>
-          
-            <div class="r-81">
-            <div class="r-81-titulo">R-81</div>
-            <div class="r-81-titulo2"><h6>Robô Solda Ponto KUKA KR-210</h6 ></div>
+
+            <div class="ativos-grid">
+                <!-- Card 1: R-01 -->
+                <div class="ativo-card ativo-falha">
+                    <div class="ativo-header">
+                        <span class="ativo-codigo">R-01</span>
+                        <span class="ativo-status status-falha"><span class="status-dot"></span>FALHA</span>
+                    </div>
+                    <div class="ativo-info">
+                        <h3 class="ativo-nome">Robô Solda Ponto KUKA KR-210</h3>
+                        <p class="ativo-setor">Setor: <strong>Solda Ponto</strong></p>
+                    </div>
+                    <div class="ativo-desc">
+                        Sobreaquecimento crítico no transformador de solda (94°C). Bloqueio automático acionado.
+                    </div>
+                    <div class="ativo-divisor"></div>
+                    <div class="ativo-metricas">
+                        <div class="metrica-box">
+                            <div class="metrica-label">TEMP.</div>
+                            <div class="metrica-valor metrica-alerta">94°C</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">OEE</div>
+                            <div class="metrica-valor">61.5%</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">VIBRAÇÃO</div>
+                            <div class="metrica-valor">4.2</div>
+                        </div>
+                    </div>
+                    <div class="ativo-acoes">
+                        <a href="#" class="btn-detalhes">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                            Detalhes
+                        </a>
+                        <a href="#" class="btn-os btn-os-vermelho">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            Abrir OS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: R-02 -->
+                <div class="ativo-card ativo-atencao">
+                    <div class="ativo-header">
+                        <span class="ativo-codigo">R-02</span>
+                        <span class="ativo-status status-atencao"><span class="status-dot"></span>ATENÇÃO</span>
+                    </div>
+                    <div class="ativo-info">
+                        <h3 class="ativo-nome">Robô Solda MIG ABB IRB-2600</h3>
+                        <p class="ativo-setor">Setor: <strong>Solda MIG</strong></p>
+                    </div>
+                    <div class="ativo-desc">
+                        Oscilação na vazão do gás de proteção e proximidade do limite térmico (76°C).
+                    </div>
+                    <div class="ativo-divisor"></div>
+                    <div class="ativo-metricas">
+                        <div class="metrica-box">
+                            <div class="metrica-label">TEMP.</div>
+                            <div class="metrica-valor">76°C</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">OEE</div>
+                            <div class="metrica-valor">83%</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">VIBRAÇÃO</div>
+                            <div class="metrica-valor">3.1</div>
+                        </div>
+                    </div>
+                    <div class="ativo-acoes">
+                        <a href="#" class="btn-detalhes">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                            Detalhes
+                        </a>
+                        <a href="#" class="btn-os btn-os-azul">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            Abrir OS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: P-04 -->
+                <div class="ativo-card ativo-falha">
+                    <div class="ativo-header">
+                        <span class="ativo-codigo">P-04</span>
+                        <span class="ativo-status status-falha"><span class="status-dot"></span>FALHA</span>
+                    </div>
+                    <div class="ativo-info">
+                        <h3 class="ativo-nome">Prensa Hidráulica Schuler 800T</h3>
+                        <p class="ativo-setor">Setor: <strong>Estamparia</strong></p>
+                    </div>
+                    <div class="ativo-desc">
+                        Queda abrupta de pressão no circuito hidráulico secundário e vibração elevada.
+                    </div>
+                    <div class="ativo-divisor"></div>
+                    <div class="ativo-metricas">
+                        <div class="metrica-box">
+                            <div class="metrica-label">TEMP.</div>
+                            <div class="metrica-valor metrica-alerta">88°C</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">OEE</div>
+                            <div class="metrica-valor">54%</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">VIBRAÇÃO</div>
+                            <div class="metrica-valor">6.8</div>
+                        </div>
+                    </div>
+                    <div class="ativo-acoes">
+                        <a href="#" class="btn-detalhes">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                            Detalhes
+                        </a>
+                        <a href="#" class="btn-os btn-os-vermelho">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            Abrir OS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4: R-05 -->
+                <div class="ativo-card ativo-ok">
+                    <div class="ativo-header">
+                        <span class="ativo-codigo">R-05</span>
+                        <span class="ativo-status status-ok"><span class="status-dot"></span>OK</span>
+                    </div>
+                    <div class="ativo-info">
+                        <h3 class="ativo-nome">Robô Solda Ponto FANUC R-2000iC</h3>
+                        <p class="ativo-setor">Setor: <strong>Solda Ponto</strong></p>
+                    </div>
+                    <div class="ativo-desc">
+                        Operando dentro dos parâmetros ideais.
+                    </div>
+                    <div class="ativo-divisor"></div>
+                    <div class="ativo-metricas">
+                        <div class="metrica-box">
+                            <div class="metrica-label">TEMP.</div>
+                            <div class="metrica-valor">58°C</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">OEE</div>
+                            <div class="metrica-valor">94.8%</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">VIBRAÇÃO</div>
+                            <div class="metrica-valor">1.4</div>
+                        </div>
+                    </div>
+                    <div class="ativo-acoes">
+                        <a href="#" class="btn-detalhes">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                            Detalhes
+                        </a>
+                        <a href="#" class="btn-os btn-os-azul">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            Abrir OS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 5: PT-02 -->
+                <div class="ativo-card ativo-ok">
+                    <div class="ativo-header">
+                        <span class="ativo-codigo">PT-02</span>
+                        <span class="ativo-status status-ok"><span class="status-dot"></span>OK</span>
+                    </div>
+                    <div class="ativo-info">
+                        <h3 class="ativo-nome">Cabine Pintura Eletrostática Dürr</h3>
+                        <p class="ativo-setor">Setor: <strong>Pintura</strong></p>
+                    </div>
+                    <div class="ativo-desc">
+                        Pressão positiva de cabine e exaustão estabilizadas.
+                    </div>
+                    <div class="ativo-divisor"></div>
+                    <div class="ativo-metricas">
+                        <div class="metrica-box">
+                            <div class="metrica-label">TEMP.</div>
+                            <div class="metrica-valor">26°C</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">OEE</div>
+                            <div class="metrica-valor">91.5%</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">VIBRAÇÃO</div>
+                            <div class="metrica-valor">0.9</div>
+                        </div>
+                    </div>
+                    <div class="ativo-acoes">
+                        <a href="#" class="btn-detalhes">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                            Detalhes
+                        </a>
+                        <a href="#" class="btn-os btn-os-azul">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            Abrir OS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6: R-08 -->
+                <div class="ativo-card ativo-atencao">
+                    <div class="ativo-header">
+                        <span class="ativo-codigo">R-08</span>
+                        <span class="ativo-status status-atencao"><span class="status-dot"></span>ATENÇÃO</span>
+                    </div>
+                    <div class="ativo-info">
+                        <h3 class="ativo-nome">Robô Solda MIG Yaskawa Motoman</h3>
+                        <p class="ativo-setor">Setor: <strong>Solda MIG</strong></p>
+                    </div>
+                    <div class="ativo-desc">
+                        Contador atingiu 98.6% da vida útil preventiva do redutor do eixo 3.
+                    </div>
+                    <div class="ativo-divisor"></div>
+                    <div class="ativo-metricas">
+                        <div class="metrica-box">
+                            <div class="metrica-label">TEMP.</div>
+                            <div class="metrica-valor">71°C</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">OEE</div>
+                            <div class="metrica-valor">85.4%</div>
+                        </div>
+                        <div class="metrica-box">
+                            <div class="metrica-label">VIBRAÇÃO</div>
+                            <div class="metrica-valor">2.7</div>
+                        </div>
+                    </div>
+                    <div class="ativo-acoes">
+                        <a href="#" class="btn-detalhes">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                            Detalhes
+                        </a>
+                        <a href="#" class="btn-os btn-os-azul">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            Abrir OS
+                        </a>
+                    </div>
+                </div>
             </div>
-         </div> 
         </div>
     </div>
-   
 </div>

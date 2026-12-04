@@ -235,7 +235,9 @@
 
 .conteudo {
     width: 100%;
-    height: 3000px;
+    min-height: 1420px;
+    height: auto;
+    padding-bottom: 50px;
     background-color: #F5F7FA;
     border: 2px solid black;
 }
@@ -651,7 +653,7 @@
 }
 
 /*Alerta Preventivo FIM*/
-
+/*Código Feito por Humanos*/
 /*Falha Crítica COMEÇO*/
 
 .qee3 {
@@ -920,43 +922,227 @@
 
 /* Campos de Máquinas (06) */
 
-.r-81 {
-    width: 300px;
-    height: 275px;
-    border: 2px solid rgb(255, 0, 0);
-    border-radius: 10px;
-    margin-top: 200px;
-    display: flex;
-    align-items: center;     
-    justify-content:  center; 
-    margin-left: 0px;
-    background-color: white;
+.ativos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 1100px;
+    margin-top: 24px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.r-81-titulo {
-    width: 40px;
-    height: 18px;
-    border: 2px solid rgb(0, 0, 0);
-    border-radius: 10px;
-    margin-top: -220px;
+.ativo-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 18px 20px;
+    box-sizing: border-box;
     display: flex;
-    align-items: center;     
-    justify-content:  center; 
-    margin-left: -65px;
-    color:white;
-    background-color: black;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
 }
 
-.r-81-titulo2 {
-    width: 220px;
-    height: 30px;
-    border: 0px solid rgb(0, 0, 0);
-    border-radius: 10px;
-    margin-top: -160px;
+.ativo-falha {
+    border: 1.5px solid #fca5a5;
+}
+
+.ativo-atencao {
+    border: 1.5px solid #fcd34d;
+}
+
+.ativo-ok {
+    border: 1.5px solid #e2e8f0;
+}
+
+.ativo-header {
     display: flex;
-    align-items: center;     
-    justify-content:  center; 
-    margin-left: -42px;
-    color:rgb(0, 0, 0);
-    font-size: 21px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ativo-codigo {
+    background-color: #091126;
+    color: #ffffff;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.4px;
+}
+
+.ativo-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 999px;
+    letter-spacing: 0.3px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.status-falha {
+    background-color: #fef2f2;
+    border: 1px solid #fca5a5;
+    color: #b91c1c;
+}
+
+.status-falha .status-dot {
+    background-color: #ef4444;
+}
+
+.status-atencao {
+    background-color: #fefce8;
+    border: 1px solid #fcd34d;
+    color: #854d0e;
+}
+
+.status-atencao .status-dot {
+    background-color: #f59e0b;
+}
+
+.status-ok {
+    background-color: #ecfdf5;
+    border: 1px solid #86efac;
+    color: #166534;
+}
+
+.status-ok .status-dot {
+    background-color: #10b981;
+}
+
+.ativo-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.ativo-nome {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.25;
+}
+
+.ativo-setor {
+    margin: 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.ativo-setor strong {
+    color: #334155;
+    font-weight: 600;
+}
+
+.ativo-desc {
+    background-color: #f8fafc;
+    border: 1px solid #f1f5f9;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #475569;
+    min-height: 54px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.ativo-divisor {
+    height: 1px;
+    width: 100%;
+    background-color: #f1f5f9;
+}
+
+.ativo-metricas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.metrica-box {
+    background-color: #f8fafc;
+    border-radius: 8px;
+    padding: 8px 6px;
+    text-align: center;
+}
+
+.metrica-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.4px;
+    margin-bottom: 4px;
+}
+
+.metrica-valor {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.metrica-alerta {
+    color: #b91c1c;
+}
+
+.ativo-acoes {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 10px;
+    margin-top: 2px;
+}
+
+.btn-detalhes,
+.btn-os {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn-detalhes {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+}
+
+.btn-detalhes:hover {
+    background-color: #e2e8f0;
+}
+
+.btn-os {
+    color: #ffffff;
+    border: none;
+}
+
+.btn-os-azul {
+    background-color: #1d4ed8;
+}
+
+.btn-os-azul:hover {
+    background-color: #1e40af;
+}
+
+.btn-os-vermelho {
+    background-color: #b91c1c;
+}
+
+.btn-os-vermelho:hover {
+    background-color: #991b1b;
 }
