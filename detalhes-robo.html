@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style-tela2.css">
+</head>
+</head>
+<body>
+    
+</body>
+</html>
+<div class="topo">
+    <div class="logo">🤖</div>
+    <div class="titulo">
+        <h2>METALÚRGIA DIGITAL</h2>
+        <div class="titulo2"><h4>IHM V2.4</h4 ></div></div>
+        <div class="titulo3">IoT Online<h5>
+        <div class="a"><h1>.</h1></div>   
+        </div><h1></div>
+    <div class="subtitulo"></div>
+    <div class="caminho-pao1"><a href="index" class="menu-item">🔧Modo Técnico (Tablet)</a></div>
+    <div class="caminho-pao2"><a href="index.html" class="menu-item2">📈Modo Engenheiro (Gestão)</a></div>
+    <div class="fundo-pao"></div>
+    <div class="fundo-pao2">🕓Turno 02    20:48</div>
+    <div class=""></div>
+    <div class="sub"><h5> industria celulas robotizadas e estamparia</h5></div>
+    <div class="caminho-pao3"></div>
+    
+    <div class="botao">
+        <div class="a1">  
+        <div class="botao"><a href="index.html" class="botaoa">▦ 1. Monitoramento & Alertas</a></div>
+        </div>
+        <div class="botao2"><a href="index.html" class="botaob">※ 2. Detalhe do Robô/Ativo</a></div>
+        </div>
+         <div class="botao3"><a href="index.html" class="botaoc">📋 3. Ordem de Serviço (OS)    </a></div>
+        </div>
+          <div class="botao4"><a href="index.html" class="botaod">📢 4. Comunicados & Decissões</a></div>
+        </div>
+
+<div class="aa"></div>
+
+<div class="conteudo">
+    <div class="painel-container">
+        <!-- Faixa de Visão -->
+        <div class="visao-banner">
+            <div class="visao-banner-esq">
+                <div class="visao-icone">🔧</div>
+                <div>
+                    <div class="visao-titulo">Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</div>
+                    <div class="visao-sub">Controles ampliados para toque (touch-friendly), alertas críticos em destaque e acesso direto à Ordem de Serviço.</div>
+                </div>
+            </div>
+            <div class="visao-badge">🛡️ Dados Restritos da Planta</div>
+        </div>
+
+        <!-- Barra Voltar + Trocar Ativo -->
+        <div class="barra-ativo">
+            <a href="index" class="btn-voltar">← Voltar ao Monitoramento</a>
+            <div class="trocar-ativo">
+                <label for="select-ativo" class="trocar-label">TROCAR ATIVO:</label>
+                <select id="select-ativo" class="trocar-select">
+                    <option value="R-01" selected>[R-01] Robô Solda Ponto KUKA KR-210</option>
+                    <option value="R-02">[R-02] Robô Solda MIG ABB IRB-2600</option>
+                    <option value="P-04">[P-04] Prensa Hidráulica Schuler 800T</option>
+                    <option value="R-05">[R-05] Robô Solda Ponto FANUC R-2000iC</option>
+                    <option value="PT-02">[PT-02] Cabine Pintura Eletrostática Dürr</option>
+                    <option value="R-08">[R-08] Robô Solda MIG Yaskawa Motoman</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Card Principal do Ativo -->
+        <div class="detalhe-card">
+            <div class="detalhe-topo">
+                <div class="detalhe-identidade">
+                    <div class="robo-icone-box">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 21h14"/>
+                            <path d="M8 21v-3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3"/>
+                            <path d="M12 16v-4"/>
+                            <path d="M12 12l4-5"/>
+                            <circle cx="16" cy="7" r="1.5"/>
+                            <path d="M16 7l3 2"/>
+                            <path d="M18.5 8.5l1 1.5"/>
+                            <path d="M19.5 8l1.5-.5"/>
+                            <circle cx="12" cy="12" r="1.5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="detalhe-badges">
+                            <span class="badge-codigo">R-01</span>
+                            <span class="badge-falha">FALHA</span>
+                            <span class="badge-setor">Setor: Solda Ponto</span>
+                        </div>
+                        <h2 class="detalhe-nome">Robô Solda Ponto KUKA KR-210</h2>
+                        <p class="detalhe-desc">Célula principal de ponteamento estrutural do chassi — Linha Automotiva A.</p>
+                    </div>
+                </div>
+                <a href="#" class="btn-abrir-os-grande">Abrir Ordem de Serviço para este Ativo</a>
+            </div>
+
+            <div class="telemetria-grid">
+                <div class="telemetria-box">
+                    <div class="telemetria-label">
+                        <span class="tel-ico tel-ico-vermelho">🌡️</span> TEMPERATURA
+                    </div>
+                    <div class="telemetria-valor telemetria-alerta">94 °C</div>
+                    <div class="telemetria-sub">Limite nominal: 80 °C</div>
+                </div>
+
+                <div class="telemetria-box">
+                    <div class="telemetria-label">
+                        <span class="tel-ico tel-ico-amarelo">⚡</span> CORRENTE ELÉTRICA
+                    </div>
+                    <div class="telemetria-valor">48.5 A</div>
+                    <div class="telemetria-sub">Trifásico 380V</div>
+                </div>
+
+                <div class="telemetria-box">
+                    <div class="telemetria-label">
+                        <span class="tel-ico tel-ico-azul">🔄</span> CICLOS OPERADOS
+                    </div>
+                    <div class="telemetria-valor">142.890</div>
+                    <div class="telemetria-sub">Revisão a cada 150k</div>
+                </div>
+
+                <div class="telemetria-box">
+                    <div class="telemetria-label">
+                        <span class="tel-ico tel-ico-verde">📈</span> VIBRAÇÃO EIXO
+                    </div>
+                    <div class="telemetria-valor">4.2 mm/s</div>
+                    <div class="telemetria-sub">ISO 10816-3</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção Inferior: Especificações + Histórico -->
+        <div class="detalhe-inferior">
+            <!-- Especificações Técnicas -->
+            <div class="painel-card">
+                <div class="painel-card-titulo">
+                    <span class="card-ico card-ico-azul">📋</span>
+                    <h3>Especificações Técnicas do Equipamento</h3>
+                </div>
+                <table class="tabela-specs">
+                    <thead>
+                        <tr>
+                            <th>PARÂMETRO TÉCNICO</th>
+                            <th>ESPECIFICAÇÃO</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="spec-chave">Fabricante / Modelo</td>
+                            <td class="spec-valor">KUKA Robotics KR 210 R2700</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-chave">Carga Útil Máxima</td>
+                            <td class="spec-valor">210 kg / Alcance 2.700 mm</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-chave">Controlador IHM</td>
+                            <td class="spec-valor">KR C4 Industrial Ethernet</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-chave">Pinça de Solda</td>
+                            <td class="spec-valor">Servo-pinça MFDC 1000Hz</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-chave">Protocolo IoT</td>
+                            <td class="spec-valor">OPC-UA / MQTT Broker Planta 01</td>
+                        </tr>
+                        <tr>
+                            <td class="spec-chave">Última Preventiva</td>
+                            <td class="spec-valor">12/10/2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Histórico de Alertas -->
+            <div class="painel-card">
+                <div class="painel-card-titulo">
+                    <span class="card-ico card-ico-amarelo">🕒</span>
+                    <h3>Histórico de Alertas e Telemetria IoT</h3>
+                </div>
+                <div class="historico-lista">
+                    <div class="historico-item">
+                        <div class="hist-ico hist-ico-falha">✕</div>
+                        <div class="hist-corpo">
+                            <div class="hist-topo">
+                                <span class="hist-status hist-status-falha">FALHA</span>
+                                <span class="hist-hora">Hoje, 19:42</span>
+                            </div>
+                            <div class="hist-msg">Alarme E-402: Temperatura do transformador excedeu 90°C.</div>
+                        </div>
+                    </div>
+
+                    <div class="historico-item">
+                        <div class="hist-ico hist-ico-atencao">!</div>
+                        <div class="hist-corpo">
+                            <div class="hist-topo">
+                                <span class="hist-status hist-status-atencao">ATENÇÃO</span>
+                                <span class="hist-hora">Hoje, 18:15</span>
+                            </div>
+                            <div class="hist-msg">Pré-alarme térmico: 82°C detectado durante pico de ciclo.</div>
+                        </div>
+                    </div>
+
+                    <div class="historico-item">
+                        <div class="hist-ico hist-ico-ok">✓</div>
+                        <div class="hist-corpo">
+                            <div class="hist-topo">
+                                <span class="hist-status hist-status-ok">OK</span>
+                                <span class="hist-hora">Ontem, 14:10</span>
+                            </div>
+                            <div class="hist-msg">Calibração de eletrodos concluída sem desvios.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

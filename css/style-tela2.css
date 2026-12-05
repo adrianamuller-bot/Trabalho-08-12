@@ -1,0 +1,698 @@
+.topo {
+    height: 150px;
+    width: 100%;
+    border: 2px solid black;
+    margin-bottom: 0px;
+    background-color: rgb(0, 28, 52);
+}
+
+.logo {
+    height: 45px;
+    width: 40px;
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 10px;
+    background-color:blue;
+    border-radius: 10px;
+    border-color: blue;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+    font-size: 25px;
+}
+
+.titulo {
+    height: 50px;
+    width: 300px;
+    border: 0px solid black;
+    margin-left: 92px;
+    margin-top: -70px;
+    color:aliceblue;
+
+}
+
+.titulo2 {
+    height: 50px;
+    width: 200px;
+    border: 0px solid black;
+    margin-left: 279px;
+    margin-top: -41px;
+    color:blue;
+}
+
+    .titulo3 {
+    height: 20px;
+    width: 107px;
+    border: 1px solid black;
+    margin-left: 460px;
+    margin-top: -45px;
+    color: rgb(0, 255, 0);
+    text-align: center;
+    border-radius: 8px;
+    border-color: rgb(3, 171, 3);
+}
+
+.menu-item {
+    color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 10px 10px;
+            background-color: #ffb700;    
+            border-radius: 8px;
+            transition: background 0.2s;
+            margin-left: 70px;
+            color: black;
+}
+
+.menu-item2 {
+    color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 8px 10px;
+            background-color:  rgb(0, 33, 62);  
+            border-radius: 8px;
+            transition: background 0.2s;
+            margin-left: 60px;
+            display: flex;
+            align-items: center;     
+            justify-content: center;
+             
+}
+
+.caminho-pao1{
+    height: 50px;
+    width: 280px;
+    border: 0px solid black;
+    margin-left: 535px;
+    margin-top: -135px;
+    border-radius: 10px;
+
+}
+
+.caminho-pao2{
+    height: 50px;
+    width: 280px;
+    border: 0px solid black;
+    margin-left: 745px;
+    margin-top: -55px;
+    border-radius: 10px;
+}
+.a{
+    height: 5px;
+    width: 5px;
+    border: 0px solid black;
+    margin-left: 5px;
+    margin-top: -54px;
+    color: rgb(0, 255, 0);
+
+}
+
+.fundo-pao {
+    height: 45px;
+    width: 460px;
+    border: 2px solid black;
+    margin-left: 585px;
+    margin-top: -56px;
+    border-radius: 10px;
+    border-color: rgb(3, 24, 129);
+}
+
+.fundo-pao2 {
+    height: 45px;
+    width: 140px;
+    border: 0px solid black;
+    margin-left: 1080px;
+    margin-top: -50px;
+    border-radius: 10px;
+    border-color: rgb(3, 24, 129);
+    color: #ffffff;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+}
+
+.sub {
+    height: 20px;
+    width: 400px;
+    border: 0px solid black;   
+    margin-left: 95px;
+    margin-top: -15px; 
+    color:#ffffff;
+    display: flex;
+    align-items: center;     
+    
+}
+
+.botao {
+    height: 50px;
+    width: 1050px;
+    border: 0px solid black;   
+    margin-left: 95px;
+    margin-top: 30px; 
+}
+
+.botaoa { /*MONITORAMENTO DE ALERTAS*/
+    color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 10px 40px;
+            background-color: #021640;    
+            border-radius: 10px;
+            transition: background 0.2s;
+            margin-left: -55px;
+}
+
+.botao1 {
+    color: #ffffff;
+    
+}
+
+.text1 {
+    color: #ffffff;
+    margin-left: -10px;
+    margin-top: -15px; 
+}
+
+.botaob { /*demais botoes, será feito botão c*/
+
+    color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 10px 40px;
+            background-color: #0051ff;    
+            border-radius: 10px;
+            transition: background 0.2s;
+            margin-left: 275px;
+            margin-top: -30px;
+}
+ 
+.botaoc {
+    color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 10px 40px;
+            background-color: #021640;    
+            border-radius: 10px;
+            transition: background 0.2s;
+            margin-left: 275px;
+            margin-top: -30px;
+}
+
+.botaod {
+    color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 10px 40px;
+            background-color: #021640;    
+            border-radius: 10px;
+            transition: background 0.2s;
+            margin-left: 275px;
+            margin-top: -30px;
+}
+.botao2 {   
+    margin-left: -25px;
+    margin-top: 0px; 
+    
+}
+
+.a1{
+ color: #ffffff;
+    margin-left: -92px;
+    margin-top: 0px; 
+    border: 0px solid black;
+    height: 0px;
+    width: 300px;
+}
+
+.a2{
+ color: #ffffff;
+    margin-left: 350px;
+    margin-top: 0px; 
+    border: 1px solid black;
+    height: 50px;
+    width: 300px;
+    display: flex;
+    align-items: center;     
+    justify-content: right;
+}
+
+.botao3 {   
+    margin-left: 355px;
+    margin-top: -53px;
+}
+
+.botao4 {   
+    margin-left: 650px;
+    margin-top: -21px;
+}
+
+.aa {
+    width: 100%;
+    height: 5px;
+    background-color:#0051ff ;
+    margin-top: 40px;
+}
+
+/* Conteúdo Tela 2 - Detalhe do Robô / Ativo */
+
+.conteudo {
+    width: 100%;
+    min-height: calc(100vh - 155px);
+    background-color: #f5f7fa;
+    padding: 20px 0 50px 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+.painel-container {
+    width: 1100px;
+    margin-left: 74px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Faixa de Visão */
+.visao-banner {
+    background-color: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.visao-banner-esq {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.visao-icone {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background-color: #fef3c7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.visao-titulo {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.visao-sub {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+.visao-badge {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+/* Barra Voltar + Trocar Ativo */
+.barra-ativo {
+    background-color: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.btn-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f172a;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn-voltar:hover {
+    background-color: #e2e8f0;
+}
+
+.trocar-ativo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.trocar-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.4px;
+}
+
+.trocar-select {
+    background-color: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0f172a;
+    min-width: 270px;
+    cursor: pointer;
+    outline: none;
+}
+
+.trocar-select:focus {
+    border-color: #1d4ed8;
+}
+
+/* Card Principal do Ativo */
+.detalhe-card {
+    background-color: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detalhe-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.detalhe-identidade {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.robo-icone-box {
+    width: 58px;
+    height: 58px;
+    border-radius: 12px;
+    background-color: #091126;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.detalhe-badges {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.badge-codigo {
+    background-color: #091126;
+    color: #ffffff;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 6px;
+}
+
+.badge-falha {
+    background-color: #fef2f2;
+    border: 1px solid #fca5a5;
+    color: #b91c1c;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+.badge-setor {
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+.detalhe-nome {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.detalhe-desc {
+    margin: 4px 0 0 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.btn-abrir-os-grande {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 13px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+.btn-abrir-os-grande:hover {
+    background-color: #1e40af;
+}
+
+/* 4 Cards de Telemetria */
+.telemetria-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.telemetria-box {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.telemetria-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.4px;
+    margin-bottom: 10px;
+}
+
+.telemetria-valor {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.telemetria-alerta {
+    color: #b91c1c;
+}
+
+.telemetria-sub {
+    font-size: 11px;
+    color: #64748b;
+}
+
+/* Grade Inferior: Especificações + Histórico */
+.detalhe-inferior {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.painel-card {
+    background-color: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.painel-card-titulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.painel-card-titulo h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.card-ico {
+    font-size: 16px;
+}
+
+/* Tabela de Especificações */
+.tabela-specs {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabela-specs thead th {
+    background-color: #f8fafc;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.4px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tabela-specs tbody td {
+    padding: 12px 14px;
+    font-size: 13px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.tabela-specs tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.spec-chave {
+    color: #475569;
+    font-weight: 500;
+}
+
+.spec-valor {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+/* Histórico de Alertas */
+.historico-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.historico-item {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.hist-ico {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.hist-ico-falha {
+    border: 1.5px solid #dc2626;
+    color: #dc2626;
+    background-color: #fef2f2;
+}
+
+.hist-ico-atencao {
+    border: 1.5px solid #d97706;
+    color: #d97706;
+    background-color: #fefce8;
+}
+
+.hist-ico-ok {
+    border: 1.5px solid #16a34a;
+    color: #16a34a;
+    background-color: #ecfdf5;
+}
+
+.hist-corpo {
+    flex: 1;
+}
+
+.hist-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.hist-status {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.hist-status-falha {
+    color: #b91c1c;
+}
+
+.hist-status-atencao {
+    color: #b45309;
+}
+
+.hist-status-ok {
+    color: #15803d;
+}
+
+.hist-hora {
+    font-size: 11px;
+    color: #64748b;
+    font-family: 'Consolas', 'Courier New', monospace;
+}
+
+.hist-msg {
+    font-size: 13px;
+    color: #334155;
+    line-height: 1.4;
+}
