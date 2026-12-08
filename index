@@ -32,11 +32,11 @@
         <div class="a1">  
         <div class="botao"><a href="index.html" class="botaoa">▦ 1. Monitoramento & Alertas</a></div>
         </div>
-        <div class="botao2"><a href="index.html" class="botaob">※ 2. Detalhe do Robô/Ativo</a></div>
+        <div class="botao2"><a href="detalhes-robo.html" class="botaob">※ 2. Detalhe do Robô/Ativo</a></div>
         </div>
-         <div class="botao3"><a href="index.html" class="botaob">📋 3. Ordem de Serviço (OS)    </a></div>
+         <div class="botao3"><a href="ordem-servico.html" class="botaob">📋 3. Ordem de Serviço (OS)    </a></div>
         </div>
-          <div class="botao4"><a href="index.html" class="botaob">📢 4. Comunicados & Decissões</a></div>
+          <div class="botao4"><a href="comunicados.html" class="botaob">📢 4. Comunicados & Decissões</a></div>
         </div>
     <div class="aa"></div>
 <div class="conteudo">

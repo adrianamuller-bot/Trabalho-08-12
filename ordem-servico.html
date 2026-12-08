@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metalúrgica Digital - Ordem de Serviço (OS)</title>
+    <link rel="stylesheet" href="./css/style-tela3.css">
+</head>
+<body>
+    
+</body>
+</html>
+<div class="topo">
+    <div class="logo">🤖</div>
+    <div class="titulo">
+        <h2>METALÚRGIA DIGITAL</h2>
+        <div class="titulo2"><h4>IHM V2.4</h4></div></div>
+        <div class="titulo3">IoT Online<h5>
+        <div class="a"><h1>.</h1></div>   
+        </div><h1></div>
+    <div class="subtitulo"></div>
+    <div class="caminho-pao1"><a href="index" class="menu-item">🔧Modo Técnico (Tablet)</a></div>
+    <div class="caminho-pao2"><a href="index" class="menu-item2">📈Modo Engenheiro (Gestão)</a></div>
+    <div class="fundo-pao"></div>
+    <div class="fundo-pao2">🕓Turno 02    20:48</div>
+    <div class=""></div>
+    <div class="sub"><h5> industria celulas robotizadas e estamparia</h5></div>
+    <div class="caminho-pao3"></div>
+    
+    <div class="botao">
+        <div class="a1">  
+        <div class="botao"><a href="index" class="botaoa">▦ 1. Monitoramento & Alertas</a></div>
+        </div>
+        <div class="botao2"><a href="detalhes-robo.html" class="botaob">※ 2. Detalhe do Robô/Ativo</a></div>
+        </div>
+         <div class="botao3"><a href="ordem-servico.html" class="botaoc">📋 3. Ordem de Serviço (OS)    </a></div>
+        </div>
+          <div class="botao4"><a href="comunicados.html" class="botaod">📢 4. Comunicados & Decissões</a></div>
+        </div>
+
+<div class="aa"></div>
+
+<div class="conteudo">
+    <div class="painel-container">
+        <!-- Faixa de Visão -->
+        <div class="visao-banner">
+            <div class="visao-banner-esq">
+                <div class="visao-icone">🔧</div>
+                <div>
+                    <div class="visao-titulo">Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</div>
+                    <div class="visao-sub">Controles ampliados para toque (touch-friendly), alertas críticos em destaque e acesso direto à Ordem de Serviço.</div>
+                </div>
+            </div>
+            <div class="visao-badge">🛡️ Dados Restritos da Planta</div>
+        </div>
+
+        <!-- Cabeçalho da Página -->
+        <div class="os-cabecalho">
+            <h1 class="os-titulo-principal">Abertura e Gestão de Ordem de Serviço (OS)</h1>
+            <p class="os-subtitulo-principal">Registre ocorrências de manutenção corretiva ou preditiva com validação de dados e salvamento de rascunho local.</p>
+        </div>
+
+        <!-- Grade Principal: Formulário + Lista de OS Ativas -->
+        <div class="os-grid">
+            <!-- Coluna Esquerda: Nova Ordem de Serviço -->
+            <div class="painel-card">
+                <div class="card-header-row">
+                    <div class="painel-card-titulo">
+                        <span class="card-ico">📄</span>
+                        <h3>Nova Ordem de Serviço</h3>
+                    </div>
+                    <span class="campos-obrigatorios">* Campos obrigatórios</span>
+                </div>
+
+                <form class="os-form" action="#" method="post">
+                    <div class="form-grupo">
+                        <label for="equipamento" class="form-label">Equipamento / Robô Alvo <span class="req">*</span></label>
+                        <select id="equipamento" class="form-control form-select">
+                            <option value="" selected disabled>Selecione o equipamento...</option>
+                            <option value="R-01">[R-01] Robô Solda Ponto KUKA KR-210</option>
+                            <option value="R-02">[R-02] Robô Solda MIG ABB IRB-2600</option>
+                            <option value="P-04">[P-04] Prensa Hidráulica Schuler 800T</option>
+                            <option value="R-05">[R-05] Robô Solda Ponto FANUC R-2000iC</option>
+                            <option value="PT-02">[PT-02] Cabine Pintura Eletrostática Dürr</option>
+                            <option value="R-08">[R-08] Robô Solda MIG Yaskawa Motoman</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-grupo">
+                            <label for="prioridade" class="form-label">Nível de Prioridade <span class="req">*</span></label>
+                            <select id="prioridade" class="form-control form-select">
+                                <option value="" selected disabled>Selecione a prioridade...</option>
+                                <option value="critica">Crítica (Linha Parada)</option>
+                                <option value="alta">Alta (Urgente)</option>
+                                <option value="media">Média (Programada)</option>
+                                <option value="baixa">Baixa (Preventiva)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="solicitante" class="form-label">Nome / Matrícula do Solicitante <span class="req">*</span></label>
+                            <input id="solicitante" type="text" class="form-control" placeholder="Ex: Carlos Silva (Mat. 4092)">
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-grupo">
+                            <label for="email" class="form-label">E-mail Corporativo <span class="req">*</span></label>
+                            <input id="email" type="email" class="form-control" placeholder="tecnico@metalurgica.com.br">
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="telefone" class="form-label">Telefone / Celular de Turno <span class="req">*</span></label>
+                            <input id="telefone" type="tel" class="form-control" placeholder="(49) 99988-7766">
+                        </div>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="diagnostico" class="form-label">Diagnóstico Inicial / Sintoma Observado <span class="req">*</span></label>
+                        <textarea id="diagnostico" class="form-control form-textarea" rows="4" placeholder="Descreva o código de alarme na IHM, ruído anormal, temperatura medida ou peça danificada (mínimo 15 caracteres)..."></textarea>
+                    </div>
+
+                    <div class="form-acoes">
+                        <button type="button" class="btn-rascunho">💾 Salvar Rascunho Local</button>
+                        <button type="reset" class="btn-limpar">🗑️ Limpar</button>
+                        <button type="submit" class="btn-emitir">➤ Emitir Ordem de Serviço</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Coluna Direita: Ordens de Serviço Ativas -->
+            <div class="painel-card os-ativas-card">
+                <div class="card-header-row">
+                    <div class="painel-card-titulo">
+                        <span class="card-ico">✅</span>
+                        <h3>Ordens de Serviço Ativas</h3>
+                    </div>
+                    <span class="badge-ativas">1 ativa(s)</span>
+                </div>
+
+                <div class="os-lista">
+                    <div class="os-item">
+                        <div class="os-item-topo">
+                            <span class="os-codigo">OS-2026-089</span>
+                            <span class="os-prioridade-critica">Crítica (Linha Parada)</span>
+                        </div>
+                        <div class="os-item-equipamento">[P-04] Prensa Hidráulica Schuler 800T</div>
+                        <p class="os-item-desc">Vazamento identificado no bloco distribuidor hidráulico B. Necessária substituição de vedação.</p>
+                        <div class="os-item-rodape">
+                            <span>Solicitante: <strong>Marcos Oliveira (Mat. 3104)</strong></span>
+                            <span class="os-item-hora">Hoje, 19:35</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

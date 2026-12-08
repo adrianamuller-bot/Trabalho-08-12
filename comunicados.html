@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metalúrgica Digital - Comunicados & Decisões</title>
+    <link rel="stylesheet" href="./css/style-tela4.css">
+</head>
+<body>
+    
+</body>
+</html>
+<div class="topo">
+    <div class="logo">🤖</div>
+    <div class="titulo">
+        <h2>METALÚRGIA DIGITAL</h2>
+        <div class="titulo2"><h4>IHM V2.4</h4></div></div>
+        <div class="titulo3">IoT Online<h5>
+        <div class="a"><h1>.</h1></div>   
+        </div><h1></div>
+    <div class="subtitulo"></div>
+    <div class="caminho-pao1"><a href="index" class="menu-item">🔧Modo Técnico (Tablet)</a></div>
+    <div class="caminho-pao2"><a href="index" class="menu-item2">📈Modo Engenheiro (Gestão)</a></div>
+    <div class="fundo-pao"></div>
+    <div class="fundo-pao2">🕓Turno 02    20:48</div>
+    <div class=""></div>
+    <div class="sub"><h5> industria celulas robotizadas e estamparia</h5></div>
+    <div class="caminho-pao3"></div>
+    
+    <div class="botao">
+        <div class="a1">  
+        <div class="botao"><a href="index" class="botaoa">▦ 1. Monitoramento & Alertas</a></div>
+        </div>
+        <div class="botao2"><a href="detalhes-robo.html" class="botaob">※ 2. Detalhe do Robô/Ativo</a></div>
+        </div>
+         <div class="botao3"><a href="ordem-servico.html" class="botaoc">📋 3. Ordem de Serviço (OS)    </a></div>
+        </div>
+          <div class="botao4"><a href="comunicados.html" class="botaod">📢 4. Comunicados & Decissões</a></div>
+        </div>
+
+<div class="aa"></div>
+
+<div class="conteudo">
+    <div class="painel-container">
+        <!-- Faixa de Visão -->
+        <div class="visao-banner">
+            <div class="visao-banner-esq">
+                <div class="visao-icone">🔧</div>
+                <div>
+                    <div class="visao-titulo">Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</div>
+                    <div class="visao-sub">Controles ampliados para toque (touch-friendly), alertas críticos em destaque e acesso direto à Ordem de Serviço.</div>
+                </div>
+            </div>
+            <div class="visao-badge">🛡️ Dados Restritos da Planta</div>
+        </div>
+
+        <!-- Cabeçalho da Página -->
+        <div class="mural-cabecalho">
+            <h1 class="mural-titulo-principal">Mural de Comunicados &amp; Decisões Operacionais</h1>
+            <p class="mural-subtitulo-principal">Canal oficial entre Engenharia de Produção e Equipe de Manutenção do chão de fábrica.</p>
+        </div>
+
+        <!-- Grade Principal: Formulário à esquerda + Comunicados à direita -->
+        <div class="mural-grid">
+            <!-- Coluna Esquerda: Registrar Decisão / Comunicado -->
+            <div class="painel-card">
+                <div class="painel-card-titulo">
+                    <span class="card-ico">📝</span>
+                    <h3>Registrar Decisão / Comunicado</h3>
+                </div>
+
+                <form class="mural-form" action="#" method="post">
+                    <div class="form-grupo">
+                        <label for="titulo-diretriz" class="form-label">Título da Diretriz <span class="req">*</span></label>
+                        <input id="titulo-diretriz" type="text" class="form-control" placeholder="Ex: Redirecionamento de lote para Célula R-02">
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-grupo">
+                            <label for="categoria" class="form-label">Categoria</label>
+                            <select id="categoria" class="form-control form-select">
+                                <option value="engenharia" selected>Decisão de Engenharia</option>
+                                <option value="seguranca">Segurança / NR-12</option>
+                                <option value="operacional">Aviso Operacional</option>
+                                <option value="preventiva">Manutenção Programada</option>
+                            </select>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="responsavel" class="form-label">Responsável <span class="req">*</span></label>
+                            <input id="responsavel" type="text" class="form-control" placeholder="Eng. Rodrigo M.">
+                        </div>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="instrucao" class="form-label">Instrução Operacional <span class="req">*</span></label>
+                        <textarea id="instrucao" class="form-control form-textarea" rows="4" placeholder="Detalhe o procedimento para os operadores e técnicos de manutenção..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-publicar">📡 Publicar no Mural da Planta</button>
+                </form>
+            </div>
+
+            <!-- Coluna Direita: Lista de Comunicados -->
+            <div class="mural-lista">
+                <!-- Comunicado 1 -->
+                <div class="comunicado-card">
+                    <div class="comunicado-topo">
+                        <span class="cat-badge cat-engenharia">Decisão de Engenharia</span>
+                        <span class="comunicado-hora">Hoje, 19:45</span>
+                    </div>
+                    <h3 class="comunicado-titulo">Redirecionamento Temporário de Lote — Célula R-01 para R-05</h3>
+                    <p class="comunicado-texto">
+                        Devido ao sobreaquecimento do transformador no Robô R-01, o lote #442 de chassis deve ser absorvido pela célula FANUC R-05 até a conclusão da Ordem de Serviço.
+                    </p>
+                    <div class="comunicado-rodape">
+                        <span class="autor-ico">👤</span>
+                        <span>Publicado por: <strong>Eng. Rodrigo Rabenhorst</strong></span>
+                    </div>
+                </div>
+
+                <!-- Comunicado 2 -->
+                <div class="comunicado-card">
+                    <div class="comunicado-topo">
+                        <span class="cat-badge cat-seguranca">Segurança / NR-12</span>
+                        <span class="comunicado-hora">Hoje, 14:00</span>
+                    </div>
+                    <h3 class="comunicado-titulo">Inspeção Obrigatória de Cortinas de Luz NR-12 (Estamparia)</h3>
+                    <p class="comunicado-texto">
+                        Antes de rearmar qualquer prensa hidráulica após manutenção corretiva, validar o teste de intertravamento óptico junto ao líder de turno.
+                    </p>
+                    <div class="comunicado-rodape">
+                        <span class="autor-ico">👤</span>
+                        <span>Publicado por: <strong>Segurança do Trabalho</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
